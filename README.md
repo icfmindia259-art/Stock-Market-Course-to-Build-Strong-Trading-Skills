@@ -1,0 +1,2 @@
+# Stock-Market-Course-to-Build-Strong-Trading-Skills
+A Stock Market Course to Build Strong Trading Skills is an essential step for anyone looking to gain confidence and success in trading, whether you are a beginner or an intermediate investor. This course focuses on teaching the fundamentals of the stock market, including technical analysis, chart patterns, risk management, and investment strategies
